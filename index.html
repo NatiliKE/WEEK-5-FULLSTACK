@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Metadata -->
+  <title>Accessible & SEO-Friendly Webpage</title>
+  <meta name="description" content="A sample HTML5 web page demonstrating semantic structure, accessibility best practices, and SEO basics.">
+
+  <!-- Accessibility: Provide a meaningful language attribute and metadata -->
+</head>
+<body>
+  <!-- Header landmark -->
+  <header>
+    <h1>My Accessible & SEO-Friendly Webpage</h1>
+    <p>Building semantic HTML5 structure with accessibility and SEO in mind.</p>
+  </header>
+
+  <!-- Navigation landmark -->
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main landmark -->
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>About This Page</h2>
+      <p>This page is built with HTML5 semantic tags, accessibility best practices, and SEO fundamentals. It avoids unnecessary <code>&lt;div&gt;</code> and <code>&lt;span&gt;</code> elements.</p>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" aria-labelledby="articles-heading">
+      <h2 id="articles-heading">Latest Articles</h2>
+
+      <article>
+        <h3>Why Semantic HTML Matters</h3>
+        <p>Semantic HTML improves both accessibility and SEO by providing meaningful structure. Screen readers and search engines can interpret content more effectively.</p>
+      </article>
+
+      <article>
+        <h3>Accessibility Basics for Beginners</h3>
+        <p>Accessibility ensures that websites are usable by everyone, including people with disabilities. Using proper landmarks, alt text, and clear navigation helps achieve this.</p>
+      </article>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>If you'd like to learn more, feel free to <a href="mailto:info@example.com">email me</a>.</p>
+    </section>
+  </main>
+
+  <!-- Footer landmark -->
+  <footer>
+    <p>&copy; 2025 My Accessible Website. All rights reserved.</p>
+  </footer>
+</body>
+</html>
